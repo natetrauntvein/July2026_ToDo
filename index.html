@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nate's July Leadership Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Summer 2026</p>
+      <h1>July Leadership Dashboard</h1>
+      <p class="subtitle">Build systems. Build relationships. Build the future of RAM.</p>
+    </div>
+    <div class="hero-card">
+      <div class="big-number" id="overallPercent">0%</div>
+      <div class="label">Overall Progress</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid stats-grid">
+      <div class="stat"><span id="completedCount">0</span><p>Tasks Complete</p></div>
+      <div class="stat"><span id="remainingCount">0</span><p>Tasks Remaining</p></div>
+      <div class="stat"><span id="priorityCount">0</span><p>Priority Tasks Left</p></div>
+      <div class="stat"><span>Jul 24–Aug 2</span><p>Offline Creation Window</p></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Workstream Progress</h2>
+        <button onclick="resetData()" class="secondary">Reset Progress</button>
+      </div>
+      <div id="workstreamProgress" class="workstream-progress"></div>
+    </section>
+
+    <section class="two-col">
+      <div class="panel">
+        <h2>July Calendar Roadmap</h2>
+        <div id="calendarRoadmap" class="calendar"></div>
+      </div>
+
+      <div class="panel">
+        <h2>This Week's Focus</h2>
+        <label for="weekSelect">Choose week</label>
+        <select id="weekSelect"></select>
+        <div id="weeklyTasks"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Master Task Tracker</h2>
+        <div class="filters">
+          <select id="streamFilter"><option value="All">All workstreams</option></select>
+          <select id="statusFilter">
+            <option value="All">All statuses</option>
+            <option value="Incomplete">Incomplete</option>
+            <option value="Complete">Complete</option>
+          </select>
+        </div>
+      </div>
+      <div id="taskList" class="task-list"></div>
+    </section>
+
+    <section class="panel offline">
+      <h2>Offline Creation Window: July 24–August 2</h2>
+      <p>Use this as a writing and thinking retreat: no email, no meetings, no constant inputs.</p>
+      <div class="offline-grid">
+        <div><strong>COSMA/COAPRT</strong><br />Read, outline, revise, annotate.</div>
+        <div><strong>Courses</strong><br />Sketch RAM 1000, 1500, and 4900 improvements.</div>
+        <div><strong>Senate</strong><br />Write vision, listening strategy, and committee approach.</div>
+        <div><strong>Fellowship</strong><br />Draft instructor support framework and themes.</div>
+        <div><strong>Recruitment</strong><br />Clarify RAM pathways and advisor messaging.</div>
+        <div><strong>Personal</strong><br />Reflect, rest, journal, and be present.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Progress is saved in this browser using local storage.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
